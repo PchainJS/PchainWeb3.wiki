@@ -441,6 +441,27 @@ console.log(hash); // "0xed973b234cf2238052c9ac87072c71bcf33abc1bbd721018e0cca44
 console.log(hashOfHash); // "0x85dd39c91a64167ba20732b228251e67caed1462d4bcf036af88dc6856d0fdcc"
 ```
  ***
+ #### web3.getVoteHash
+     web3.getVoteHash(from, pubKey,amount,salt)
+ ##### Parameters
+ 1. `from`: address, 20 Bytes - the address who triggers the action
+2. `pubkey`: hex string, 128 Bytes - the BLS Public Key who triggers the action
+3. `amount`: hex string - the amount of vote
+4. `salt`: string - salt string
+ ##### Returns
+ `String` - The Keccak-256 SHA3 of the given data.
+ ##### Example
+ ```js
+var from = "4CACBCBF218679DCC9574A90A2061BCA4A8D8B6C";
+var pubkey = "7315DF293B07C52EF6C1FC05018A1CA4FB630F6DBD4F1216804FEDDC2F04CD2932A5AB72B6910145ED97A5FFA0CDCB818F928A8921FDAE8033BF4259AC3400552065951D2440C25A6994367E1DC60EE34B34CB85CD95304B24F9A07473163F1F24C79AC5CBEC240B5EAA80907F6B3EDD44FD8341BF6EB8179334105FEDE6E790";
+var amount = 500;
+var salt = "ABCD";
+
+var hash  = web3.getVoteHash(from,pubkey,amount,salt);
+// "0x78701448b4ee6fc4edc940266bcebc3e21b1b3c208957cb081cfba5a629beb72"
+```
+
+ ***
  #### web3.toHex
      web3.toHex(mixed);
  
