@@ -210,6 +210,7 @@ var balance = new BigNumber('13124.234435346456466666457455567456');
   * [currentProvider](#web3currentprovider)
   * [reset()](#web3reset)
   * [sha3(string, options)](#web3sha3)
+  * [getVoteHash(from,pubKey,amoung,salt)](#web3getVoteHash)
   * [toHex(stringOrNumber)](#web3tohex)
   * [toAscii(hexString)](#web3toascii)
   * [fromAscii(textString)](#web3fromascii)
